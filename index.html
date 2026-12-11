@@ -129,6 +129,17 @@
   .modal-box iframe{width:100%;height:150px;border:1px solid var(--line);border-radius:8px;background:#fff}
   .modal-close{position:absolute;top:.6rem;right:.8rem;border:none;background:none;font-size:1.5rem;cursor:pointer;color:var(--muted)}
   .follow-embed iframe{width:100%;height:150px;border:1px solid var(--line);border-radius:8px;background:#fff;margin-top:1rem}
+  .video{display:grid;grid-template-columns:220px 1fr;gap:1rem;align-items:center;margin-top:.9rem;border:1px solid var(--line);border-radius:8px;overflow:hidden;color:var(--ink);background:#fff}
+  .video:hover{text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+  .vthumb{position:relative;display:block;aspect-ratio:16/9;background:#000}
+  .vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .play{position:absolute;left:50%;top:50%;width:54px;height:38px;margin:-19px 0 0 -27px;border-radius:10px;background:rgba(0,0,0,.72)}
+  .play::after{content:"";position:absolute;left:22px;top:11px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff}
+  .video:hover .play{background:#c4302b}
+  .vbody{padding:.6rem 1rem .6rem 0;display:flex;flex-direction:column;gap:.15rem}
+  .vbody small{color:var(--muted);font-size:.85rem}
+  .vbody .read{font-weight:600;font-size:.88rem;color:var(--brown);margin-top:.2rem}
+  @media (max-width:560px){.video{grid-template-columns:1fr}.vbody{padding:0 1rem .9rem}}
   footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 1rem 2rem}
 
   @media (max-width:860px){
@@ -377,6 +388,10 @@
               <li>TEDx speaker on neuroscience</li>
               <li>Organizer for the 2026 TEDx event</li>
             </ul>
+            <a class="video" href="https://www.youtube.com/watch?v=iJdG1biWzzQ" target="_blank" rel="noopener">
+              <span class="vthumb"><img src="https://i.ytimg.com/vi/iJdG1biWzzQ/hqdefault.jpg" alt="Thumbnail of my TEDx talk" loading="lazy"><span class="play" aria-hidden="true"></span></span>
+              <span class="vbody"><strong>Understanding the Adolescent Brain</strong><small>My TEDx talk · TEDxValley Christian High School</small><span class="read">Watch on YouTube →</span></span>
+            </a>
           </div></div>
 
           <div class="item"><div class="ilogo">🌿</div><div>
